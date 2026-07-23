@@ -1,0 +1,19 @@
+# Segredos — NUNCA vão para o repositório
+.env
+.env.*
+*.key
+*.pem
+
+# Dependências
+node_modules/
+
+# Saída do próprio robô (nunca commitar backups!)
+historico.log
+Backups/
+backup-*/
+
+# Lixo do sistema e do editor
+Thumbs.db
+desktop.ini
+.vscode/
+*.log

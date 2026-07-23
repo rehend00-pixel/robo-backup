@@ -1,0 +1,19 @@
+{
+  "_comentario": "Edite este arquivo para escolher o que salvar e para onde. Depois e so rodar o Rodar-backup.bat",
+
+  "origens": [
+    "C:\\Users\\Renato\\Documents\\PROJETOS",
+    "C:\\Users\\Renato\\Documents\\CONHECIMENTO"
+  ],
+
+  "destino": "C:\\Users\\Renato\\Backups",
+
+  "manterUltimos": 5,
+
+  "ignorar": [
+    "node_modules",
+    ".cache",
+    "tmp",
+    "temp"
+  ]
+}
